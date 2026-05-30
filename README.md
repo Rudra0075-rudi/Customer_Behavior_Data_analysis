@@ -1,2 +1,3 @@
 # Customer_Behavior_Data_analysis
 Data analytics project of customer behavior  using pythone , mysql , power bi.
+In this project, I am analyzing customer shopping behavior to understand purchasing patterns, customer segments, product preferences, discount usage, subscription behavior, and revenue trends. I used Python with Pandas for data cleaning and preparation, PostgreSQL and SQL for business analysis, and Power BI to create an interactive dashboard that presents the key insights visually. The dataset includes 3,900 customer purchase records with 18 columns, covering customer demographics, purchase details, and shopping behavior. 
